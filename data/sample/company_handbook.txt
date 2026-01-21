@@ -1,0 +1,115 @@
+TechFlow Solutions - Employee Handbook 2026
+
+CHAPTER 1: COMPANY OVERVIEW
+
+TechFlow Solutions was founded in 2018 by Sarah Chen and Marcus Rodriguez in San Francisco, California. The company specializes in enterprise software solutions for supply chain management and logistics optimization. As of January 2026, TechFlow employs over 850 people across 12 global offices.
+
+Our Mission: To revolutionize supply chain operations through intelligent automation and real-time analytics.
+
+Our Core Values:
+1. Innovation First - We embrace new technologies and creative solutions
+2. Customer Success - Our clients' success is our success
+3. Integrity Always - We operate with transparency and honesty
+4. Team Collaboration - We achieve more together than alone
+5. Continuous Learning - We invest in personal and professional growth
+
+CHAPTER 2: PRODUCTS AND SERVICES
+
+FlowTrack Pro
+Our flagship product, FlowTrack Pro, is an end-to-end supply chain visibility platform. It provides real-time tracking of shipments across multiple carriers, predictive analytics for delivery times, and automated exception handling. Pricing starts at $2,500 per month for small businesses and scales up to enterprise agreements for larger organizations.
+
+FlowOptimize AI
+Released in 2024, FlowOptimize AI uses machine learning to optimize inventory levels, reduce waste, and predict demand patterns. The system integrates with major ERP platforms including SAP, Oracle, and Microsoft Dynamics. Annual licensing costs range from $15,000 to $150,000 depending on transaction volume.
+
+FlowConnect API
+Our integration platform allows third-party developers to build applications on top of TechFlow's infrastructure. The API handles over 50 million requests daily and maintains 99.97% uptime. Developer access is free for up to 10,000 API calls per month.
+
+CHAPTER 3: EMPLOYEE BENEFITS
+
+Health Insurance
+All full-time employees are eligible for comprehensive health insurance starting on their first day. TechFlow covers 90% of premiums for employees and 75% for dependents. Plans include medical, dental, and vision coverage through BlueCross BlueShield.
+
+Retirement Plans
+TechFlow offers a 401(k) plan with company matching up to 6% of salary. Employees are immediately vested in their own contributions, with company match vesting over a 3-year period.
+
+Paid Time Off
+- Annual Leave: 20 days per year (increases to 25 days after 5 years)
+- Sick Leave: 10 days per year
+- Parental Leave: 16 weeks paid for primary caregivers, 8 weeks for secondary
+- Bereavement Leave: Up to 5 days for immediate family
+
+Professional Development
+Each employee receives a $3,000 annual budget for conferences, courses, and certifications. The company also provides access to LinkedIn Learning and internal mentorship programs.
+
+CHAPTER 4: WORKPLACE POLICIES
+
+Working Hours
+Standard office hours are 9:00 AM to 5:30 PM local time, Monday through Friday. However, TechFlow operates on a flexible schedule policy, allowing employees to adjust their hours with manager approval.
+
+Remote Work Policy
+Employees may work remotely up to 3 days per week. Fully remote positions are available for certain roles with VP approval. All remote workers must maintain a secure home office setup and reliable internet connection (minimum 50 Mbps).
+
+Code of Conduct
+All employees must:
+- Treat colleagues with respect and professionalism
+- Protect confidential company and client information
+- Report any conflicts of interest
+- Follow information security protocols
+- Complete annual compliance training
+
+CHAPTER 5: TECHNOLOGY AND SECURITY
+
+Equipment
+New employees receive a company laptop (MacBook Pro or Dell XPS based on preference), monitor, and peripherals. Equipment must be returned upon departure from the company.
+
+Software Access
+Standard software includes Microsoft 365, Slack, Zoom, and department-specific tools. Access requests for additional software go through the IT Help Desk (helpdesk@techflow.com).
+
+Security Requirements
+- All devices must have full-disk encryption enabled
+- Passwords must be at least 14 characters with complexity requirements
+- Multi-factor authentication is mandatory for all company systems
+- VPN must be used when accessing company resources remotely
+- Security awareness training is required quarterly
+
+Data Classification
+- Public: Marketing materials, press releases
+- Internal: General company communications, policies
+- Confidential: Customer data, financial reports, source code
+- Restricted: Personal employee data, security credentials
+
+CHAPTER 6: ORGANIZATIONAL STRUCTURE
+
+Executive Team
+- CEO: Sarah Chen
+- CTO: Marcus Rodriguez (Co-founder)
+- CFO: Jennifer Walsh
+- COO: David Park
+- VP Engineering: Aisha Patel
+- VP Sales: Thomas Mueller
+- VP Product: Rachel Kim
+
+Departments
+Engineering: 320 employees across platform, mobile, infrastructure, and QA teams
+Sales: 150 employees covering North America, Europe, and Asia-Pacific
+Customer Success: 85 employees providing implementation and support
+Product: 45 employees for product management and design
+Marketing: 40 employees for brand, content, and demand generation
+Operations: 120 employees across HR, Finance, Legal, and IT
+Research: 90 employees focused on AI/ML and emerging technologies
+
+CHAPTER 7: CONTACT INFORMATION
+
+Main Headquarters
+TechFlow Solutions
+500 Howard Street, Suite 400
+San Francisco, CA 94105
+Phone: (415) 555-0100
+
+Support Channels
+- IT Help Desk: helpdesk@techflow.com or ext. 1001
+- HR Questions: hr@techflow.com or ext. 1002
+- Facilities: facilities@techflow.com or ext. 1003
+- Emergency: security@techflow.com or ext. 9999
+
+For additional information, visit the company intranet at intranet.techflow.com

@@ -1,0 +1,26 @@
+product_id,product_name,category,price,quantity_in_stock,supplier,warehouse_location,reorder_level,last_restocked
+SKU001,Wireless Bluetooth Headphones,Electronics,79.99,245,AudioTech Inc,Warehouse A,50,2026-01-15
+SKU002,USB-C Charging Cable 6ft,Electronics,12.99,1520,CablePro,Warehouse A,200,2026-01-10
+SKU003,Ergonomic Office Chair,Furniture,349.99,45,ComfortSeating,Warehouse B,15,2025-12-20
+SKU004,Mechanical Keyboard RGB,Electronics,129.99,180,KeyMaster,Warehouse A,40,2026-01-12
+SKU005,Standing Desk Converter,Furniture,199.99,62,ErgoWorks,Warehouse B,20,2026-01-08
+SKU006,Webcam 4K Ultra HD,Electronics,149.99,95,VisionTech,Warehouse A,25,2026-01-14
+SKU007,Monitor Arm Dual,Furniture,89.99,120,MountPro,Warehouse B,30,2026-01-05
+SKU008,Wireless Mouse Ergonomic,Electronics,49.99,310,ClickTech,Warehouse A,75,2026-01-16
+SKU009,Desk Lamp LED Adjustable,Furniture,39.99,200,LightWorks,Warehouse B,50,2026-01-11
+SKU010,Laptop Stand Aluminum,Electronics,59.99,175,TechStands,Warehouse A,40,2026-01-13
+SKU011,Noise Canceling Earbuds,Electronics,159.99,88,AudioTech Inc,Warehouse A,20,2026-01-09
+SKU012,Executive Desk Large,Furniture,599.99,18,OfficeFurniture Co,Warehouse C,5,2025-11-30
+SKU013,Document Scanner Portable,Electronics,199.99,42,ScanPro,Warehouse A,10,2026-01-07
+SKU014,Filing Cabinet 4-Drawer,Furniture,279.99,35,OfficeFurniture Co,Warehouse C,10,2025-12-15
+SKU015,HDMI Cable 10ft Premium,Electronics,24.99,890,CablePro,Warehouse A,150,2026-01-17
+SKU016,Mesh Office Chair,Furniture,249.99,55,ComfortSeating,Warehouse B,15,2026-01-02
+SKU017,USB Hub 7-Port Powered,Electronics,34.99,420,TechStands,Warehouse A,100,2026-01-14
+SKU018,Whiteboard Magnetic Large,Furniture,129.99,28,OfficePro,Warehouse C,8,2025-12-28
+SKU019,External SSD 1TB,Electronics,89.99,165,DataStore,Warehouse A,35,2026-01-15
+SKU020,Bookshelf 5-Tier,Furniture,149.99,40,OfficeFurniture Co,Warehouse C,12,2025-12-22
+SKU021,Smartphone Dock Station,Electronics,44.99,230,ChargeTech,Warehouse A,60,2026-01-18
+SKU022,Conference Table 8-Person,Furniture,899.99,8,OfficeFurniture Co,Warehouse C,3,2025-10-15
+SKU023,Wireless Presenter Remote,Electronics,29.99,340,ClickTech,Warehouse A,80,2026-01-16
+SKU024,Keyboard Wrist Rest,Furniture,19.99,450,ComfortSeating,Warehouse B,100,2026-01-12
+SKU025,Portable Projector Mini,Electronics,299.99,32,VisionTech,Warehouse A,8,2026-01-06

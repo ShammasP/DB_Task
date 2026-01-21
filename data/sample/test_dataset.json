@@ -1,0 +1,202 @@
+[
+    {
+        "question": "When was TechFlow Solutions founded and by whom?",
+        "ground_truth": "TechFlow Solutions was founded in 2018 by Sarah Chen and Marcus Rodriguez in San Francisco, California.",
+        "contexts": ["TechFlow Solutions was founded in 2018 by Sarah Chen and Marcus Rodriguez in San Francisco, California."]
+    },
+    {
+        "question": "How many employees does TechFlow have?",
+        "ground_truth": "As of January 2026, TechFlow employs over 850 people across 12 global offices.",
+        "contexts": ["As of January 2026, TechFlow employs over 850 people across 12 global offices."]
+    },
+    {
+        "question": "What is FlowTrack Pro and how much does it cost?",
+        "ground_truth": "FlowTrack Pro is an end-to-end supply chain visibility platform that provides real-time tracking of shipments. Pricing starts at $2,500 per month for small businesses.",
+        "contexts": ["FlowTrack Pro is an end-to-end supply chain visibility platform. Pricing starts at $2,500 per month for small businesses."]
+    },
+    {
+        "question": "What ERP platforms does FlowOptimize AI integrate with?",
+        "ground_truth": "FlowOptimize AI integrates with major ERP platforms including SAP, Oracle, and Microsoft Dynamics.",
+        "contexts": ["The system integrates with major ERP platforms including SAP, Oracle, and Microsoft Dynamics."]
+    },
+    {
+        "question": "How much annual leave do TechFlow employees get?",
+        "ground_truth": "Employees get 20 days annual leave per year, increasing to 25 days after 5 years.",
+        "contexts": ["Annual Leave: 20 days per year (increases to 25 days after 5 years)"]
+    },
+    {
+        "question": "What is the company's 401k matching policy?",
+        "ground_truth": "TechFlow offers a 401(k) plan with company matching up to 6% of salary.",
+        "contexts": ["TechFlow offers a 401(k) plan with company matching up to 6% of salary."]
+    },
+    {
+        "question": "How many days per week can employees work remotely?",
+        "ground_truth": "Employees may work remotely up to 3 days per week.",
+        "contexts": ["Employees may work remotely up to 3 days per week."]
+    },
+    {
+        "question": "What is the minimum password length requirement?",
+        "ground_truth": "Passwords must be at least 14 characters with complexity requirements.",
+        "contexts": ["Passwords must be at least 14 characters with complexity requirements."]
+    },
+    {
+        "question": "Who is the CEO of TechFlow Solutions?",
+        "ground_truth": "The CEO of TechFlow Solutions is Sarah Chen.",
+        "contexts": ["CEO: Sarah Chen"]
+    },
+    {
+        "question": "How many employees work in the Engineering department?",
+        "ground_truth": "Engineering has 320 employees across platform, mobile, infrastructure, and QA teams.",
+        "contexts": ["Engineering: 320 employees across platform, mobile, infrastructure, and QA teams"]
+    },
+    {
+        "question": "What is the price of the Ergonomic Office Chair?",
+        "ground_truth": "The Ergonomic Office Chair (SKU003) costs $349.99.",
+        "contexts": ["SKU003,Ergonomic Office Chair,Furniture,349.99"]
+    },
+    {
+        "question": "Which products are supplied by AudioTech Inc?",
+        "ground_truth": "AudioTech Inc supplies the Wireless Bluetooth Headphones and Noise Canceling Earbuds.",
+        "contexts": ["Wireless Bluetooth Headphones,Electronics,79.99,245,AudioTech Inc", "Noise Canceling Earbuds,Electronics,159.99,88,AudioTech Inc"]
+    },
+    {
+        "question": "What items are stored in Warehouse C?",
+        "ground_truth": "Warehouse C contains Executive Desk Large, Filing Cabinet 4-Drawer, Whiteboard Magnetic Large, Bookshelf 5-Tier, Conference Table 8-Person.",
+        "contexts": ["Executive Desk Large,Furniture,599.99,18,OfficeFurniture Co,Warehouse C", "Filing Cabinet 4-Drawer,Furniture,279.99,35,OfficeFurniture Co,Warehouse C"]
+    },
+    {
+        "question": "What is the most expensive product in the inventory?",
+        "ground_truth": "The most expensive product is the Conference Table 8-Person at $899.99.",
+        "contexts": ["Conference Table 8-Person,Furniture,899.99,8"]
+    },
+    {
+        "question": "How many USB-C Charging Cables are in stock?",
+        "ground_truth": "There are 1520 USB-C Charging Cables 6ft in stock.",
+        "contexts": ["USB-C Charging Cable 6ft,Electronics,12.99,1520"]
+    },
+    {
+        "question": "What are the minimum server requirements for FlowTrack Pro?",
+        "ground_truth": "Minimum server requirements are 8 CPU cores, 32GB RAM, and 500GB SSD storage.",
+        "contexts": ["Minimum: 8 CPU cores, 32GB RAM, 500GB SSD storage"]
+    },
+    {
+        "question": "What is the API rate limit for FlowTrack Pro?",
+        "ground_truth": "The API rate limit is 1000 requests per minute per API key.",
+        "contexts": ["Rate limiting: 1000 requests per minute per API key"]
+    },
+    {
+        "question": "What is the target SLA uptime for FlowTrack Pro?",
+        "ground_truth": "The target SLA is 99.95% uptime, with actual 2025 performance at 99.97%.",
+        "contexts": ["Target SLA: 99.95% uptime", "Actual (2025): 99.97% uptime"]
+    },
+    {
+        "question": "What encryption standard is used for data at rest?",
+        "ground_truth": "AES-256-GCM encryption is used for all data at rest.",
+        "contexts": ["At Rest: AES-256-GCM for all data"]
+    },
+    {
+        "question": "What compliance certifications does FlowTrack Pro have?",
+        "ground_truth": "FlowTrack Pro is SOC 2 Type II certified, GDPR compliant, CCPA compliant, ISO 27001 certified, and PCI DSS Level 1.",
+        "contexts": ["SOC 2 Type II certified", "GDPR compliant", "ISO 27001 certified", "PCI DSS Level 1"]
+    },
+    {
+        "question": "What shipping carriers are directly integrated with FlowTrack Pro?",
+        "ground_truth": "FedEx, UPS, DHL, USPS, and Amazon Logistics are directly integrated carriers.",
+        "contexts": ["FedEx (Direct API)", "UPS (Direct API)", "DHL (Direct API)", "USPS (Direct API)", "Amazon Logistics (Partner API)"]
+    },
+    {
+        "question": "What is the professional development budget for employees?",
+        "ground_truth": "Each employee receives a $3,000 annual budget for conferences, courses, and certifications.",
+        "contexts": ["Each employee receives a $3,000 annual budget for conferences, courses, and certifications."]
+    },
+    {
+        "question": "What is the parental leave policy?",
+        "ground_truth": "Primary caregivers get 16 weeks paid parental leave, and secondary caregivers get 8 weeks.",
+        "contexts": ["Parental Leave: 16 weeks paid for primary caregivers, 8 weeks for secondary"]
+    },
+    {
+        "question": "What is the IT Help Desk contact information?",
+        "ground_truth": "IT Help Desk can be reached at helpdesk@techflow.com or extension 1001.",
+        "contexts": ["IT Help Desk: helpdesk@techflow.com or ext. 1001"]
+    },
+    {
+        "question": "What is the headquarters address of TechFlow?",
+        "ground_truth": "TechFlow headquarters is at 500 Howard Street, Suite 400, San Francisco, CA 94105.",
+        "contexts": ["500 Howard Street, Suite 400", "San Francisco, CA 94105"]
+    },
+    {
+        "question": "How long is data retained for completed shipments?",
+        "ground_truth": "Completed shipments are retained in hot storage for 2 years and archived for 7 years for compliance.",
+        "contexts": ["Completed shipments: 2 years hot storage", "Archive: 7 years cold storage (compliance)"]
+    },
+    {
+        "question": "What is the price of the Mechanical Keyboard RGB?",
+        "ground_truth": "The Mechanical Keyboard RGB costs $129.99.",
+        "contexts": ["Mechanical Keyboard RGB,Electronics,129.99,180"]
+    },
+    {
+        "question": "What observability stack does FlowTrack Pro use?",
+        "ground_truth": "FlowTrack Pro uses Prometheus with Grafana for metrics, Elasticsearch with Kibana for logs, and Jaeger for distributed tracing.",
+        "contexts": ["Metrics: Prometheus + Grafana", "Logs: Elasticsearch + Kibana", "Traces: Jaeger distributed tracing"]
+    },
+    {
+        "question": "What is the API response time for search queries?",
+        "ground_truth": "Search queries return in sub-100ms for up to 10 million records.",
+        "contexts": ["Search: Sub-100ms for 10 million records"]
+    },
+    {
+        "question": "What health percentage of premiums does TechFlow cover for employees?",
+        "ground_truth": "TechFlow covers 90% of premiums for employees and 75% for dependents.",
+        "contexts": ["TechFlow covers 90% of premiums for employees and 75% for dependents."]
+    },
+    {
+        "question": "What is the reorder level for Wireless Bluetooth Headphones?",
+        "ground_truth": "The reorder level for Wireless Bluetooth Headphones is 50 units.",
+        "contexts": ["Wireless Bluetooth Headphones,Electronics,79.99,245,AudioTech Inc,Warehouse A,50"]
+    },
+    {
+        "question": "What are the five core values of TechFlow?",
+        "ground_truth": "The five core values are Innovation First, Customer Success, Integrity Always, Team Collaboration, and Continuous Learning.",
+        "contexts": ["Innovation First", "Customer Success", "Integrity Always", "Team Collaboration", "Continuous Learning"]
+    },
+    {
+        "question": "How many API calls per month are free for developers?",
+        "ground_truth": "Developer access is free for up to 10,000 API calls per month.",
+        "contexts": ["Developer access is free for up to 10,000 API calls per month."]
+    },
+    {
+        "question": "What is the response time for Enterprise support tier?",
+        "ground_truth": "Enterprise tier provides 24/7 phone support with 1-hour critical response time.",
+        "contexts": ["Enterprise: 24/7 phone support, 1-hour critical response"]
+    },
+    {
+        "question": "What furniture products does OfficeFurniture Co supply?",
+        "ground_truth": "OfficeFurniture Co supplies Executive Desk Large, Filing Cabinet 4-Drawer, Bookshelf 5-Tier, and Conference Table 8-Person.",
+        "contexts": ["Executive Desk Large,Furniture,599.99,18,OfficeFurniture Co", "Filing Cabinet 4-Drawer,Furniture,279.99,35,OfficeFurniture Co"]
+    },
+    {
+        "question": "What is the FlowConnect API uptime?",
+        "ground_truth": "The FlowConnect API maintains 99.97% uptime and handles over 50 million requests daily.",
+        "contexts": ["The API handles over 50 million requests daily and maintains 99.97% uptime."]
+    },
+    {
+        "question": "What data formats are supported for import?",
+        "ground_truth": "Supported import formats include CSV, JSON, XML, and EDI (X12, EDIFACT).",
+        "contexts": ["Import: CSV, JSON, XML, EDI (X12, EDIFACT)"]
+    },
+    {
+        "question": "What is the disaster recovery RTO?",
+        "ground_truth": "The disaster recovery RTO (Recovery Time Objective) is 15 minutes with an RPO of 1 minute.",
+        "contexts": ["Disaster Recovery: RPO 1 minute, RTO 15 minutes"]
+    },
+    {
+        "question": "What is the price range for FlowOptimize AI licensing?",
+        "ground_truth": "FlowOptimize AI annual licensing costs range from $15,000 to $150,000 depending on transaction volume.",
+        "contexts": ["Annual licensing costs range from $15,000 to $150,000 depending on transaction volume."]
+    },
+    {
+        "question": "Who is the VP of Engineering at TechFlow?",
+        "ground_truth": "The VP of Engineering is Aisha Patel.",
+        "contexts": ["VP Engineering: Aisha Patel"]
+    }
+]

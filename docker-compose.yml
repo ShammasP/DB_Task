@@ -1,0 +1,108 @@
+services:
+  # Weaviate Vector Database
+  weaviate:
+    image: semitechnologies/weaviate:1.28.2
+    container_name: docqa-weaviate
+    restart: unless-stopped
+    ports:
+      - "8080:8080"
+      - "50051:50051"
+    environment:
+      QUERY_DEFAULTS_LIMIT: 25
+      AUTHENTICATION_ANONYMOUS_ACCESS_ENABLED: 'true'
+      PERSISTENCE_DATA_PATH: '/var/lib/weaviate'
+      DEFAULT_VECTORIZER_MODULE: 'none'
+      ENABLE_MODULES: ''
+      CLUSTER_HOSTNAME: 'node1'
+    volumes:
+      - weaviate_data:/var/lib/weaviate
+    networks:
+      - docqa-network
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q --spider http://localhost:8080/v1/.well-known/ready || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 10s
+
+  # Ollama LLM Server
+  ollama:
+    image: ollama/ollama:latest
+    container_name: docqa-ollama
+    restart: unless-stopped
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama_data:/root/.ollama
+    networks:
+      - docqa-network
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    # If no GPU, comment out the deploy section above
+
+  # Ollama Model Setup (runs once to pull models)
+  ollama-setup:
+    image: ollama/ollama:latest
+    container_name: docqa-ollama-setup
+    depends_on:
+      ollama:
+        condition: service_started
+    networks:
+      - docqa-network
+    entrypoint: ["/bin/sh", "-c"]
+    command:
+      - |
+        sleep 10
+        echo "Pulling llama3.2 model..."
+        ollama pull llama3.2
+        echo "Pulling nomic-embed-text model..."
+        ollama pull nomic-embed-text
+        echo "Models ready!"
+    environment:
+      OLLAMA_HOST: http://ollama:11434
+
+  # Document Q&A Application
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: docqa-app
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    environment:
+      - WEAVIATE_URL=http://weaviate:8080
+      - OLLAMA_BASE_URL=http://ollama:11434
+      - OLLAMA_MODEL=llama3.2
+      - OLLAMA_EMBED_MODEL=nomic-embed-text
+      - UPLOAD_DIR=/app/uploads
+      - API_HOST=0.0.0.0
+      - API_PORT=8000
+    volumes:
+      - ./uploads:/app/uploads
+      - ./data:/app/data
+    depends_on:
+      weaviate:
+        condition: service_healthy
+      ollama:
+        condition: service_started
+    networks:
+      - docqa-network
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+networks:
+  docqa-network:
+    driver: bridge
+
+volumes:
+  weaviate_data:
+  ollama_data:
