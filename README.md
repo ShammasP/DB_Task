@@ -23,14 +23,14 @@ An agentic document question-answering system built with LangChain/LangGraph, We
 │                                                                         │
 │  ┌──────────────┐    ┌──────────────┐    ┌──────────────────────────┐   │
 │  │   FastAPI    │    │   LangGraph  │    │      Query               │   │
-│  │   + Web UI   │───▶│    Agent     │───▶│   Decomposition         │   │
+│  │   + Web UI   │──▶│    Agent     │───▶│   Decomposition          │   │
 │  │              │    │   (RAG)      │    │   + Reranking            │   │
 │  └──────────────┘    └──────────────┘    └──────────────────────────┘   │
 │         │                   │                        │                  │
 │         ▼                   ▼                        ▼                  │
 │  ┌──────────────┐    ┌──────────────┐    ┌──────────────────────────┐   │
 │  │  Document    │    │   Weaviate   │    │        Ollama            │   │
-│  │  Ingestion   │───▶│   Vector     │◀───│  qwen2.5:7b + llava:7b  │   │
+│  │  Ingestion   │──▶│   Vector     │◀───│  qwen2.5:7b + llava:7b   │   │
 │  │  (Row-based) │    │    Store     │    │  + nomic-embed-text      │   │
 │  └──────────────┘    └──────────────┘    └──────────────────────────┘   │
 │                                                                         │
